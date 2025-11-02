@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول</title>
+  <style>
+    body {
+      background: #000;
+      color: #0f0;
+      font-family: 'Courier New', monospace;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+    input {
+      padding: 10px;
+      font-size: 1.2em;
+      border: 2px solid #0f0;
+      background: #000;
+      color: #0f0;
+      outline: none;
+    }
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      font-size: 1em;
+      cursor: pointer;
+      background: #0f0;
+      border: none;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+  <h1>أدخل اسمك لفتح الموقع</h1>
+  <input type="text" id="username" placeholder="اسمك هنا" />
+  <button onclick="checkName()">دخول</button>
+
+  <script>
+    function checkName() {
+      const input = document.getElementById('username').value.trim();
+      const myName = "Yass Elias Daoud"; // ضع اسمك هنا
+      if(input === myName) {
+        window.location.href = "main.html";
+      } else {
+        alert("الاسم غير صحيح!");
+      }
+    }
+  </script>
+</body>
+</html>
